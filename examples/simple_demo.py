@@ -7,7 +7,7 @@ sys.path.insert(0, os.path.join(os.path.dirname(__file__), '..'))
 from src.transformer import TransformerDecoder
 
 def main():
-    print("🤗 Transformer from Scratch Demo")
+    print("Transformer from Scratch Demo")
     print("=" * 40)
     
     # Create model
